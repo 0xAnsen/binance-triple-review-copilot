@@ -1,0 +1,13 @@
+{
+  "symbol": "ALPHAUSDT",
+  "price": 1.243,
+  "volatility_pct": 7.2,
+  "orderbook_depth_usd": 320000,
+  "expected_slippage_pct": 0.52,
+  "momentum_5m_pct": 2.9,
+  "momentum_1h_pct": 8.4,
+  "social_heat_score": 78,
+  "whale_concentration_pct": 24,
+  "audit_risk_score": 14,
+  "sell_pressure_score": 29
+}

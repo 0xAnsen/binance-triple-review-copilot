@@ -1,0 +1,13 @@
+{
+  "symbol": "BETAUSDT",
+  "price": 0.318,
+  "volatility_pct": 14.2,
+  "orderbook_depth_usd": 54000,
+  "expected_slippage_pct": 1.9,
+  "momentum_5m_pct": 0.6,
+  "momentum_1h_pct": 2.0,
+  "social_heat_score": 83,
+  "whale_concentration_pct": 46,
+  "audit_risk_score": 58,
+  "sell_pressure_score": 74
+}
